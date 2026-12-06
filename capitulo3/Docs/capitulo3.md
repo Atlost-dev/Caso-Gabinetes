@@ -113,18 +113,6 @@ La suite se ejecutó tres veces el 2026-12-05 con Python 3.14.6 y pytest 9.2.0. 
 
 En la suite final, las 19 reglas implementadas (RN-01 a RN-18 y RN-20) tienen al menos un caso y ninguna tiene casos fallidos. La Figura 3.1 muestra la corrida anterior a la corrección y la Figura 3.2 la suite final.
 
-**Figura 3.1.** Salida de `pytest` antes de corregir DEF-05 (captura con fecha visible)
-
-`[INSERTAR CAPTURA — Anexo B]`
-
-*Nota.* La línea final de la corrida fue `5 failed, 194 passed in 0.30s`.
-
-**Figura 3.2.** Salida de `pytest` de la suite final (captura con fecha visible)
-
-`[INSERTAR CAPTURA — Anexo B]`
-
-*Nota.* La línea final de la corrida fue `4 failed, 197 passed in 0.26s`.
-
 **Cómo reproducir la ejecución** (desde la carpeta `Caso-Gabinete`):
 
 ```bash
