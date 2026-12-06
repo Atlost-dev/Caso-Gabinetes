@@ -1,0 +1,286 @@
+$ date
+Sat Dec  5 19:49:16 CST 2026
+$ ../.venv/bin/pytest
+============================= test session starts ==============================
+platform darwin -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- /Users/atlost/Documents/Escuela/Tercer Semestre/Análisis de Procesos de la Industria/Caso-Gabinete/.venv/bin/python3.14
+rootdir: /Users/atlost/Documents/Escuela/Tercer Semestre/Análisis de Procesos de la Industria/Caso-Gabinete/capitulo3
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 199 items
+
+tests/test_carga_lote.py::test_RN17_ciudad_en_cobertura[le\xf3n-Le\xf3n] PASSED [  0%]
+tests/test_carga_lote.py::test_RN17_ciudad_en_cobertura[  CELAYA -Celaya] PASSED [  1%]
+tests/test_carga_lote.py::test_RN17_ciudad_en_cobertura[guanajuato-Guanajuato Capital] PASSED [  1%]
+tests/test_carga_lote.py::test_RN17_ciudad_en_cobertura[guanajuato   capital-Guanajuato Capital] PASSED [  2%]
+tests/test_carga_lote.py::test_RN17_ciudad_en_cobertura[Salamanca-Salamanca] PASSED [  2%]
+tests/test_carga_lote.py::test_RN17_ciudad_en_cobertura[irapuato-Irapuato] PASSED [  3%]
+tests/test_carga_lote.py::test_RN17_ciudad_fuera_de_cobertura[M\xe9rida] PASSED [  3%]
+tests/test_carga_lote.py::test_RN17_ciudad_fuera_de_cobertura[Leon] PASSED [  4%]
+tests/test_carga_lote.py::test_RN17_ciudad_fuera_de_cobertura[] PASSED   [  4%]
+tests/test_carga_lote.py::test_RN17_ciudad_fuera_de_cobertura[Quer\xe9taro] PASSED [  5%]
+tests/test_carga_lote.py::test_RN17_fila_valida_se_normaliza PASSED      [  5%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[id_pedido-  -Id de pedido vac\xedo] PASSED [  6%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[id_cliente--Cliente] PASSED [  6%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[id_producto--Producto] PASSED [  7%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[cantidad-0-Cantidad inv\xe1lida] PASSED [  7%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[cantidad--3-Cantidad inv\xe1lida] PASSED [  8%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[cantidad-2.5-Cantidad inv\xe1lida] PASSED [  8%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[cantidad-veinte-Cantidad inv\xe1lida] PASSED [  9%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[destino-M\xe9rida-cobertura] PASSED [  9%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[fecha_pedido-2026/12/01-Fecha inv\xe1lida] PASSED [ 10%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[situacion-terminado-Estado inv\xe1lido] PASSED [ 10%]
+tests/test_carga_lote.py::test_RN17_clases_invalidas_de_fila[situacion-en_transito-solo puede cargarse como pendiente] PASSED [ 11%]
+tests/test_carga_lote.py::test_RN17_lote_ejemplo_del_caso PASSED         [ 11%]
+tests/test_carga_lote.py::test_RN17_lote_aceptado_persiste PASSED        [ 12%]
+tests/test_carga_lote.py::test_RN17_lote_estructura_invalida_detiene[-ValueError] PASSED [ 12%]
+tests/test_carga_lote.py::test_RN17_lote_estructura_invalida_detiene[id_pedido,id_cliente\nPED-1,CLI-010\n-ValueError] PASSED [ 13%]
+tests/test_carga_lote.py::test_RN17_lote_estructura_invalida_detiene[id_pedido,id_cliente,id_producto,cantidad,origen,destino,fecha_pedido,situacion,id_ruta\n-ValueError] PASSED [ 13%]
+tests/test_carga_lote.py::test_RN17_lote_inexistente PASSED              [ 14%]
+tests/test_crud_gestores.py::test_carga_inicial_datos_del_caso PASSED    [ 14%]
+tests/test_crud_gestores.py::test_RN02_id_duplicado_se_rechaza PASSED    [ 15%]
+tests/test_crud_gestores.py::test_crear_persiste_en_csv PASSED           [ 15%]
+tests/test_crud_gestores.py::test_registro_inexistente_no_lanza[<lambda>-None] PASSED [ 16%]
+tests/test_crud_gestores.py::test_registro_inexistente_no_lanza[<lambda>-False0] PASSED [ 16%]
+tests/test_crud_gestores.py::test_registro_inexistente_no_lanza[<lambda>-False1] PASSED [ 17%]
+tests/test_crud_gestores.py::test_actualizar_no_cambia_el_id PASSED      [ 17%]
+tests/test_crud_gestores.py::test_actualizar_valor_invalido_no_modifica PASSED [ 18%]
+tests/test_crud_gestores.py::test_actualizar_campo_desconocido PASSED    [ 18%]
+tests/test_crud_gestores.py::test_RN03_pedido_con_cliente_inexistente PASSED [ 19%]
+tests/test_crud_gestores.py::test_RN03_componente_con_material_inexistente PASSED [ 19%]
+tests/test_crud_gestores.py::test_RN03_orden_con_producto_inexistente PASSED [ 20%]
+tests/test_crud_gestores.py::test_RN04_no_se_elimina_referenciado[productos-PROD-001] PASSED [ 20%]
+tests/test_crud_gestores.py::test_RN04_no_se_elimina_referenciado[materiales-MP-001] PASSED [ 21%]
+tests/test_crud_gestores.py::test_RN04_no_se_elimina_referenciado[clientes-CLI-010] PASSED [ 21%]
+tests/test_crud_gestores.py::test_RN04_no_se_elimina_referenciado[rutas-RUTA-01] PASSED [ 22%]
+tests/test_crud_gestores.py::test_RN04_pedido_con_orden_no_se_elimina PASSED [ 22%]
+tests/test_crud_gestores.py::test_RN04_eliminar_sin_referencias PASSED   [ 23%]
+tests/test_crud_gestores.py::test_RN05_retiro_limite_de_existencia[449.99-True] PASSED [ 23%]
+tests/test_crud_gestores.py::test_RN05_retiro_limite_de_existencia[450-True] PASSED [ 24%]
+tests/test_crud_gestores.py::test_RN05_retiro_limite_de_existencia[450.01-False] PASSED [ 24%]
+tests/test_crud_gestores.py::test_RN05_retiro_limite_de_existencia[451-False] PASSED [ 25%]
+tests/test_crud_gestores.py::test_RN05_cantidad_de_movimiento_invalida[0] PASSED [ 25%]
+tests/test_crud_gestores.py::test_RN05_cantidad_de_movimiento_invalida[-5] PASSED [ 26%]
+tests/test_crud_gestores.py::test_RN05_cantidad_de_movimiento_invalida[diez] PASSED [ 26%]
+tests/test_crud_gestores.py::test_ingresar_reabastece PASSED             [ 27%]
+tests/test_crud_gestores.py::test_RN06_existencia_no_se_edita_directo PASSED [ 27%]
+tests/test_crud_gestores.py::test_RN06_otros_campos_del_material_si_se_editan PASSED [ 28%]
+tests/test_crud_gestores.py::test_RN18_alerta_inicial_solo_pintura PASSED [ 28%]
+tests/test_crud_gestores.py::test_RN18_limite_stock_minimo[99.5-True] PASSED [ 29%]
+tests/test_crud_gestores.py::test_RN18_limite_stock_minimo[100-False] PASSED [ 29%]
+tests/test_crud_gestores.py::test_RN18_limite_stock_minimo[100.5-False] PASSED [ 30%]
+tests/test_defectos_abiertos.py::test_DEF01_ruta_debe_coincidir_con_destino_del_pedido FAILED [ 30%]
+tests/test_defectos_abiertos.py::test_DEF02_crear_pedido_fuera_de_cobertura FAILED [ 31%]
+tests/test_defectos_abiertos.py::test_DEF03_cancelar_pedido_libera_su_materia_prima FAILED [ 31%]
+tests/test_defectos_abiertos.py::test_DEF04_no_se_crea_orden_para_pedido_cancelado FAILED [ 32%]
+tests/test_defectos_abiertos.py::test_DEF05_pedido_no_sale_incompleto FAILED [ 32%]
+tests/test_integracion.py::test_RN07_limite_de_liberacion[1-True] PASSED [ 33%]
+tests/test_integracion.py::test_RN07_limite_de_liberacion[74-True] PASSED [ 33%]
+tests/test_integracion.py::test_RN07_limite_de_liberacion[75-True] PASSED [ 34%]
+tests/test_integracion.py::test_RN07_limite_de_liberacion[76-False] PASSED [ 34%]
+tests/test_integracion.py::test_RN07_limite_de_liberacion[80-False] PASSED [ 35%]
+tests/test_integracion.py::test_RN07_pedido_del_caso_20_gabinetes PASSED [ 35%]
+tests/test_integracion.py::test_RN07_falta_un_solo_material_no_descuenta_ninguno PASSED [ 36%]
+tests/test_integracion.py::test_RN07_liberacion_persiste_inventario PASSED [ 36%]
+tests/test_integracion.py::test_RN07_no_se_libera_dos_veces PASSED       [ 37%]
+tests/test_integracion.py::test_RN08_cancelar_validada_reintegra PASSED  [ 37%]
+tests/test_integracion.py::test_RN08_cancelar_pendiente_no_altera_inventario PASSED [ 38%]
+tests/test_integracion.py::test_RN08_no_se_cancela_en_proceso_ni_terminada[en_proceso] PASSED [ 38%]
+tests/test_integracion.py::test_RN08_no_se_cancela_en_proceso_ni_terminada[terminada] PASSED [ 39%]
+tests/test_integracion.py::test_RN18_alerta_no_bloquea_liberacion PASSED [ 39%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R1] PASSED [ 40%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R2] PASSED [ 40%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R3] PASSED [ 41%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R4] PASSED [ 41%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R5] PASSED [ 42%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R6] PASSED [ 42%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R7] PASSED [ 43%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R8] PASSED [ 43%]
+tests/test_integracion.py::test_RN10_RN11_tabla_decision_salida[R9] PASSED [ 44%]
+tests/test_integracion.py::test_RN12_cancelacion_del_pedido[None-True] PASSED [ 44%]
+tests/test_integracion.py::test_RN12_cancelacion_del_pedido[pendiente-True] PASSED [ 45%]
+tests/test_integracion.py::test_RN12_cancelacion_del_pedido[validada-True] PASSED [ 45%]
+tests/test_integracion.py::test_RN12_cancelacion_del_pedido[cancelada-True] PASSED [ 46%]
+tests/test_integracion.py::test_RN12_cancelacion_del_pedido[en_proceso-False] PASSED [ 46%]
+tests/test_integracion.py::test_RN12_cancelacion_del_pedido[terminada-False] PASSED [ 47%]
+tests/test_integracion.py::test_flujo_punta_a_punta_PED_0101 PASSED      [ 47%]
+tests/test_integracion.py::test_capacidad_cuello_de_botella_estandar PASSED [ 48%]
+tests/test_integracion.py::test_capacidad_por_turno_limites[0-0] PASSED  [ 48%]
+tests/test_integracion.py::test_capacidad_por_turno_limites[11-0] PASSED [ 49%]
+tests/test_integracion.py::test_capacidad_por_turno_limites[12-1] PASSED [ 49%]
+tests/test_integracion.py::test_capacidad_por_turno_limites[479-39] PASSED [ 50%]
+tests/test_integracion.py::test_capacidad_por_turno_limites[480-40] PASSED [ 50%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[pendiente-pendiente] PASSED [ 51%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[pendiente-en_transito] PASSED [ 51%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[pendiente-entregado] PASSED [ 52%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[pendiente-cancelado] PASSED [ 52%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[en_transito-pendiente] PASSED [ 53%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[en_transito-en_transito] PASSED [ 53%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[en_transito-entregado] PASSED [ 54%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[en_transito-cancelado] PASSED [ 54%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[entregado-pendiente] PASSED [ 55%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[entregado-en_transito] PASSED [ 55%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[entregado-entregado] PASSED [ 56%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[entregado-cancelado] PASSED [ 56%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[cancelado-pendiente] PASSED [ 57%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[cancelado-en_transito] PASSED [ 57%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[cancelado-entregado] PASSED [ 58%]
+tests/test_transicion_estados.py::test_RN09_matriz_transiciones_pedido[cancelado-cancelado] PASSED [ 58%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[pendiente-pendiente] PASSED [ 59%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[pendiente-validada] PASSED [ 59%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[pendiente-en_proceso] PASSED [ 60%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[pendiente-terminada] PASSED [ 60%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[pendiente-cancelada] PASSED [ 61%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[validada-pendiente] PASSED [ 61%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[validada-validada] PASSED [ 62%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[validada-en_proceso] PASSED [ 62%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[validada-terminada] PASSED [ 63%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[validada-cancelada] PASSED [ 63%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[en_proceso-pendiente] PASSED [ 64%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[en_proceso-validada] PASSED [ 64%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[en_proceso-en_proceso] PASSED [ 65%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[en_proceso-terminada] PASSED [ 65%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[en_proceso-cancelada] PASSED [ 66%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[terminada-pendiente] PASSED [ 66%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[terminada-validada] PASSED [ 67%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[terminada-en_proceso] PASSED [ 67%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[terminada-terminada] PASSED [ 68%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[terminada-cancelada] PASSED [ 68%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[cancelada-pendiente] PASSED [ 69%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[cancelada-validada] PASSED [ 69%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[cancelada-en_proceso] PASSED [ 70%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[cancelada-terminada] PASSED [ 70%]
+tests/test_transicion_estados.py::test_RN13_matriz_transiciones_orden[cancelada-cancelada] PASSED [ 71%]
+tests/test_transicion_estados.py::test_RN09_estado_inexistente[volando] PASSED [ 71%]
+tests/test_transicion_estados.py::test_RN09_estado_inexistente[] PASSED  [ 72%]
+tests/test_transicion_estados.py::test_RN09_estado_inexistente[PENDIENTE] PASSED [ 72%]
+tests/test_transicion_estados.py::test_RN13_en_proceso_exige_estacion_inicial PASSED [ 73%]
+tests/test_transicion_estados.py::test_RN14_recorrido_completo_por_secuencia PASSED [ 73%]
+tests/test_transicion_estados.py::test_RN14_no_avanza_fuera_de_proceso[pendiente] PASSED [ 74%]
+tests/test_transicion_estados.py::test_RN14_no_avanza_fuera_de_proceso[validada] PASSED [ 74%]
+tests/test_transicion_estados.py::test_RN13_no_inicia_produccion_sin_liberar PASSED [ 75%]
+tests/test_transicion_estados.py::test_RN16_ruta_a_pedido_pendiente PASSED [ 75%]
+tests/test_transicion_estados.py::test_RN16_ruta_a_pedido_cancelado PASSED [ 76%]
+tests/test_transicion_estados.py::test_RN16_ruta_inexistente PASSED      [ 76%]
+tests/test_transicion_estados.py::test_actualizar_pedido_no_cambia_estado_ni_ruta PASSED [ 77%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[-1-False] PASSED [ 77%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[0-False] PASSED [ 78%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[1-True] PASSED [ 78%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[2-True] PASSED [ 79%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[20-True] PASSED [ 79%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[2.5-False0] PASSED [ 80%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[2.5-False1] PASSED [ 80%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[True-False] PASSED [ 81%]
+tests/test_unitarias_entidades.py::test_RN01_cantidad_entera_mayor_que_cero[abc-False] PASSED [ 81%]
+tests/test_unitarias_entidades.py::test_RN01_existencia_no_negativa[-0.01-False] PASSED [ 82%]
+tests/test_unitarias_entidades.py::test_RN01_existencia_no_negativa[0-True] PASSED [ 82%]
+tests/test_unitarias_entidades.py::test_RN01_existencia_no_negativa[0.01-True] PASSED [ 83%]
+tests/test_unitarias_entidades.py::test_RN01_existencia_no_negativa[450-True] PASSED [ 83%]
+tests/test_unitarias_entidades.py::test_RN01_tiempo_estandar_mayor_que_cero[0-False] PASSED [ 84%]
+tests/test_unitarias_entidades.py::test_RN01_tiempo_estandar_mayor_que_cero[0.1-True] PASSED [ 84%]
+tests/test_unitarias_entidades.py::test_RN01_tiempo_estandar_mayor_que_cero[12-True] PASSED [ 85%]
+tests/test_unitarias_entidades.py::test_RN01_tiempo_estandar_mayor_que_cero[inf-False] PASSED [ 85%]
+tests/test_unitarias_entidades.py::test_RN01_texto_obligatorio_invalido[] PASSED [ 86%]
+tests/test_unitarias_entidades.py::test_RN01_texto_obligatorio_invalido[   ] PASSED [ 86%]
+tests/test_unitarias_entidades.py::test_RN01_texto_obligatorio_invalido[None] PASSED [ 87%]
+tests/test_unitarias_entidades.py::test_RN01_texto_obligatorio_invalido[123] PASSED [ 87%]
+tests/test_unitarias_entidades.py::test_RN01_texto_obligatorio_se_recorta PASSED [ 88%]
+tests/test_unitarias_entidades.py::test_RN01_si_no_validos[si-True] PASSED [ 88%]
+tests/test_unitarias_entidades.py::test_RN01_si_no_validos[S\xed-True] PASSED [ 89%]
+tests/test_unitarias_entidades.py::test_RN01_si_no_validos[ NO -False] PASSED [ 89%]
+tests/test_unitarias_entidades.py::test_RN01_si_no_validos[True-True] PASSED [ 90%]
+tests/test_unitarias_entidades.py::test_RN01_si_no_invalidos[tal vez] PASSED [ 90%]
+tests/test_unitarias_entidades.py::test_RN01_si_no_invalidos[] PASSED    [ 91%]
+tests/test_unitarias_entidades.py::test_RN01_si_no_invalidos[1] PASSED   [ 91%]
+tests/test_unitarias_entidades.py::test_RN01_si_no_invalidos[None] PASSED [ 92%]
+tests/test_unitarias_entidades.py::test_RN01_fecha[2026-12-01-True] PASSED [ 92%]
+tests/test_unitarias_entidades.py::test_RN01_fecha[2028-02-29-True] PASSED [ 93%]
+tests/test_unitarias_entidades.py::test_RN01_fecha[2026-02-29-False] PASSED [ 93%]
+tests/test_unitarias_entidades.py::test_RN01_fecha[01/12/2026-False] PASSED [ 94%]
+tests/test_unitarias_entidades.py::test_RN01_fecha[2026-13-01-False] PASSED [ 94%]
+tests/test_unitarias_entidades.py::test_RN01_fecha[-False] PASSED        [ 95%]
+tests/test_unitarias_entidades.py::test_RN15_orden_y_pedido_de_distinto_producto PASSED [ 95%]
+tests/test_unitarias_entidades.py::test_RN15_orden_sin_pedido_para_inventario PASSED [ 96%]
+tests/test_unitarias_entidades.py::test_RN14_estacion_actual_solo_en_proceso[en_proceso-True-True] PASSED [ 96%]
+tests/test_unitarias_entidades.py::test_RN14_estacion_actual_solo_en_proceso[en_proceso-False-False] PASSED [ 97%]
+tests/test_unitarias_entidades.py::test_RN14_estacion_actual_solo_en_proceso[pendiente-True-False] PASSED [ 97%]
+tests/test_unitarias_entidades.py::test_RN14_estacion_actual_solo_en_proceso[validada-True-False] PASSED [ 98%]
+tests/test_unitarias_entidades.py::test_RN14_estacion_actual_solo_en_proceso[pendiente-False-True] PASSED [ 98%]
+tests/test_unitarias_entidades.py::test_RN10_pedido_en_transito_sin_ruta_no_se_construye PASSED [ 99%]
+tests/test_unitarias_entidades.py::test_RN01_ruta_distancia_cero_invalida PASSED [100%]
+
+=================================== FAILURES ===================================
+____________ test_DEF01_ruta_debe_coincidir_con_destino_del_pedido _____________
+
+s = namespace(dir=PosixPath('/private/var/folders/2r/jnnbn8z52gv8nzs394p_2j700000gn/T/pytest-of-atlost/pytest-6/test_DEF01...6c74770>, pedidos=<sistema.GestorPedidos object at 0x106bd81d0>, ordenes=<sistema.GestorOrdenes object at 0x106cb8050>)
+
+    def test_DEF01_ruta_debe_coincidir_con_destino_del_pedido(s):
+        """Cap. 1.2: la ruta debe llevar al destino del pedido. RUTA-01 va León -> Irapuato."""
+        nuevo_pedido(s, destino="Celaya")
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_defectos_abiertos.py:13: Failed
+__________________ test_DEF02_crear_pedido_fuera_de_cobertura __________________
+
+s = namespace(dir=PosixPath('/private/var/folders/2r/jnnbn8z52gv8nzs394p_2j700000gn/T/pytest-of-atlost/pytest-6/test_DEF02...6c75070>, pedidos=<sistema.GestorPedidos object at 0x106bca350>, ordenes=<sistema.GestorOrdenes object at 0x106cb8200>)
+
+    def test_DEF02_crear_pedido_fuera_de_cobertura(s):
+        """La carga por lote rechaza 'Mérida', pero el alta directa con crear() la acepta."""
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_defectos_abiertos.py:19: Failed
+______________ test_DEF03_cancelar_pedido_libera_su_materia_prima ______________
+
+s = namespace(dir=PosixPath('/private/var/folders/2r/jnnbn8z52gv8nzs394p_2j700000gn/T/pytest-of-atlost/pytest-6/test_DEF03...6c75670>, pedidos=<sistema.GestorPedidos object at 0x106bcabd0>, ordenes=<sistema.GestorOrdenes object at 0x106cba600>)
+
+    def test_DEF03_cancelar_pedido_libera_su_materia_prima(s):
+        """Al cancelar un pedido con orden validada, la orden sigue validada y el material queda apartado."""
+        nuevo_pedido(s)
+        nueva_orden(s)
+        s.ordenes.liberar_orden("OP-001")
+        s.pedidos.cambiar_estado("PED-0101", "cancelado")
+>       assert s.ordenes.buscar("OP-001").estado == "cancelada"
+E       AssertionError: assert 'validada' == 'cancelada'
+E         
+E         - cancelada
+E         + validada
+
+tests/test_defectos_abiertos.py:29: AssertionError
+______________ test_DEF04_no_se_crea_orden_para_pedido_cancelado _______________
+
+s = namespace(dir=PosixPath('/private/var/folders/2r/jnnbn8z52gv8nzs394p_2j700000gn/T/pytest-of-atlost/pytest-6/test_DEF04...6c75cd0>, pedidos=<sistema.GestorPedidos object at 0x106bcb4d0>, ordenes=<sistema.GestorOrdenes object at 0x106cba2a0>)
+
+    def test_DEF04_no_se_crea_orden_para_pedido_cancelado(s):
+        nuevo_pedido(s)
+        s.pedidos.cambiar_estado("PED-0101", "cancelado")
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_defectos_abiertos.py:36: Failed
+_____________________ test_DEF05_pedido_no_sale_incompleto _____________________
+
+s = namespace(dir=PosixPath('/private/var/folders/2r/jnnbn8z52gv8nzs394p_2j700000gn/T/pytest-of-atlost/pytest-6/test_DEF05...6c76270>, pedidos=<sistema.GestorPedidos object at 0x106bcbbd0>, ordenes=<sistema.GestorOrdenes object at 0x106cba4e0>)
+
+    def test_DEF05_pedido_no_sale_incompleto(s):
+        """Punto de integración 4: el pedido de 20 sale con una orden terminada de solo 5 gabinetes."""
+        from conftest import terminar_orden
+        nuevo_pedido(s, cantidad=20)
+        nueva_orden(s, cantidad=5)
+        terminar_orden(s, "OP-001")
+        s.pedidos.asignar_ruta("PED-0101", "RUTA-01")
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_defectos_abiertos.py:47: Failed
+=========================== short test summary info ============================
+FAILED tests/test_defectos_abiertos.py::test_DEF01_ruta_debe_coincidir_con_destino_del_pedido
+FAILED tests/test_defectos_abiertos.py::test_DEF02_crear_pedido_fuera_de_cobertura
+FAILED tests/test_defectos_abiertos.py::test_DEF03_cancelar_pedido_libera_su_materia_prima
+FAILED tests/test_defectos_abiertos.py::test_DEF04_no_se_crea_orden_para_pedido_cancelado
+FAILED tests/test_defectos_abiertos.py::test_DEF05_pedido_no_sale_incompleto
+======================== 5 failed, 194 passed in 0.30s =========================

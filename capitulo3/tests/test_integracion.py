@@ -126,7 +126,8 @@ def llevar_orden_a(s, id_orden, estado):
 def test_RN10_RN11_tabla_decision_salida(s, regla, con_ruta, estados, sale):
     nuevo_pedido(s)
     for i, estado in enumerate(estados, start=1):
-        nueva_orden(s, id_orden=f"OP-00{i}", cantidad=10)
+        # cada orden cubre los 20 del pedido: así la tabla sigue válida cuando se corrija DEF-05
+        nueva_orden(s, id_orden=f"OP-00{i}", cantidad=20)
         llevar_orden_a(s, f"OP-00{i}", estado)
     if con_ruta:
         s.pedidos.asignar_ruta("PED-0101", "RUTA-01")

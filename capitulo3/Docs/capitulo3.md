@@ -176,17 +176,13 @@ Durante el diseño de la suite no hizo falta corregir ningún error de la propia
 
 ## 3.7 Qué no se probó y por qué
 
-**Tabla 3.9.** Elementos sin prueba automatizada
+La suite no cubre todo el sistema, y los huecos se agrupan en tres tipos: lo que no está programado, los escenarios de falla que exigen simular el entorno y los supuestos de operación del sistema.
 
-| Elemento | Motivo | Riesgo |
-|---|---|---|
-| RN-19, inspección obligatoria | No está programada (solo diseñada, Tabla 3.6) | Una orden puede pasar EST-03, EST-04 y EST-06 sin inspección |
-| Cuello real, takt time y promesa de entrega | Pendientes en la Tabla 2.1 (casos en Tabla 3.7) | La promesa al cliente se hace solo con tiempos estándar |
-| Falla de escritura a la mitad de `liberar_orden` | Exige simular un error del sistema de archivos entre `materiales.guardar()` y `self.guardar()` | Si falla la segunda escritura, el CSV queda con el inventario descontado y la orden `pendiente`. Una nueva liberación descontaría dos veces |
-| Cambio de la lista de materiales entre liberar y cancelar | No es una regla documentada | `cancelar_orden` reintegra según la lista actual, no según lo que se descontó |
-| Estaciones con secuencia repetida | El CSV del caso no la tiene y no hay regla que la prohíba | `siguiente()` dependería del orden de carga |
-| Acceso concurrente a los CSV | El sistema es de un solo usuario | Escrituras simultáneas perderían cambios |
-| Interfaz y ejecución en Colab | El curso no desarrolla interfaz; la suite corre fuera de Colab sobre el código exportado | Diferencias de versión de Python entre Colab y el equipo local |
+El primer grupo corresponde a lo que la Tabla 2.1 declara como diseñado o pendiente. La inspección obligatoria en EST-03, EST-04 y EST-06 (RN-19) no tiene código, por lo que no puede probarse de forma automática. Mientras no se programe, una orden puede recorrer la línea completa sin registrar ninguna de las tres inspecciones que exige el caso. Lo mismo ocurre con el cuello de botella real, el takt time y la promesa de entrega: el sistema solo calcula con tiempos estándar, de modo que cualquier compromiso con el cliente se basa en el supuesto de que la línea nunca se retrasa. Para ambos elementos se dejaron casos diseñados en las Tablas 3.6 y 3.7, que se automatizarán cuando el código exista.
+
+El segundo grupo reúne escenarios que el código sí contempla, pero cuya prueba exige simular fallas que la suite no reproduce. El más relevante es una falla de escritura a la mitad de `liberar_orden`. El método guarda primero el inventario (`materiales.guardar()`) y después las órdenes (`self.guardar()`). Si la segunda escritura fallara, el archivo quedaría con la materia prima descontada y la orden todavía `pendiente`, y una nueva liberación descontaría el material por segunda vez. La suite verifica la regla todo o nada en memoria y en disco, pero no el caso en que el disco falla entre ambas escrituras. Tampoco se probó un cambio en la lista de materiales entre la liberación y la cancelación de una orden. Como `cancelar_orden` reintegra según la lista vigente y no según lo que realmente se descontó, un cambio en ese intervalo produciría una reintegración incorrecta. Ninguna regla documentada prohíbe ese cambio, por lo que se dejó fuera del alcance.
+
+El tercer grupo corresponde a supuestos de operación que el equipo aceptó. No se probaron estaciones con secuencia repetida, porque el CSV del caso no las contiene y ninguna regla las prohíbe; en ese escenario, el orden de recorrido dependería del orden de carga del archivo. Tampoco se probó el acceso concurrente a los CSV, ya que el sistema es de un solo usuario; dos escrituras simultáneas perderían cambios. Por último, la suite se ejecuta fuera de Google Colab, sobre el código exportado del cuaderno, por lo que no se descarta alguna diferencia de comportamiento entre la versión de Python de Colab y la del equipo local.
 
 **Respuestas a las preguntas de la sección para la defensa:**
 
