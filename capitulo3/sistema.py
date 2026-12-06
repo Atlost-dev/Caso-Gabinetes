@@ -1222,6 +1222,12 @@ class GestorPedidos(GestorBase):
                     if orden.estado != "terminada":
                         raise TransicionInvalidaError(
                             f"No se puede enviar el pedido: la orden {orden.id_orden} está {orden.estado}")
+                producido = 0
+                for orden in activas:
+                    producido += orden.cantidad
+                if producido < pedido.cantidad:
+                    raise TransicionInvalidaError(
+                        f"No se puede enviar el pedido: las órdenes termnadas suman {producido} de {pedido.cantidad}")
             if nuevo == "cancelado":
                 for orden in ordenes:
                     if orden.estado in ("en_proceso", "terminada"):
