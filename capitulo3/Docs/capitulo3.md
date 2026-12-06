@@ -2,7 +2,7 @@
 
 > **Redactó:** [Nombre — Encargado de Pruebas] · **Revisó:** [Nombre — Arquitecto]
 >
-> *Nota para el equipo (borrar antes de entregar): las cifras de este borrador provienen de la corrida del 2026-12-05 18:40 (Python 3.14.6, pytest 9.2.0, macOS). Antes de entregar, el Encargado de Pruebas vuelve a ejecutar la suite en su equipo, toma la captura con fecha visible para el Anexo B y confirma que los totales coinciden. Si no coinciden, se corrigen aquí: ninguna cifra se estima.*
+> *Nota (borrar antes de entregar): las cifras de este borrador provienen de la corrida del 2026-12-05 18:40 (Python 3.14.6, pytest 9.2.0, macOS). Antes de entregar, el Encargado de Pruebas vuelve a ejecutar la suite en su equipo, toma la captura con fecha visible para el Anexo B y confirma que los totales coinciden. Si no coinciden, se corrigen aquí: ninguna cifra se estima.*
 
 El Capítulo 2 declaró los módulos del sistema como "implementados sin pruebas". Este capítulo documenta la suite automatizada que se construyó para cambiar ese estado: qué se probó, con qué técnica, qué resultados se obtuvieron y qué quedó fuera. La suite toma el código directamente del cuaderno `Proyecto_Final_CRUD_Gabinetes_Rutas.ipynb`, sin modificarlo, para que lo probado sea exactamente lo que se entrega.
 
