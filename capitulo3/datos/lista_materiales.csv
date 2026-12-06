@@ -1,0 +1,5 @@
+id_producto,id_material,cantidad_por_unidad
+PROD-001,MP-001,6
+PROD-001,MP-002,16
+PROD-001,MP-003,0.5
+PROD-001,MP-004,3

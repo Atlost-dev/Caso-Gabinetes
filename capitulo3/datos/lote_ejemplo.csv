@@ -1,0 +1,10 @@
+id_pedido,id_cliente,id_producto,cantidad,origen,destino,fecha_pedido,situacion,id_ruta
+PED-0201, cli-010 ,prod-001,50,león,irapuato,2026-12-02,,RUTA-01
+PED-0202,CLI-010,PROD-001,2.5,León,Celaya,2026-12-02,pendiente,
+PED-0203,CLI-999,PROD-001,25,León,Salamanca,2026-12-03,pendiente,
+PED-0204,CLI-010,PROD-001,12,León,Mérida,2026-12-03,pendiente,
+PED-0205,CLI-010,PROD-999,8,León,Celaya,2026-12-04,pendiente,
+PED-0201,CLI-010,PROD-001,5,León,Irapuato,2026-12-04,pendiente,RUTA-01
+PED-0206,CLI-010,PROD-001,30,Celaya,León,2026-12-05,en_transito,
+PED-0207,CLI-010,PROD-001,20,Salamanca,Irapuato,2026-12-05,terminado,RUTA-01
+PED-0208,CLI-010,PROD-001,40,León,guanajuato capital,2026-12-06,pendiente,RUTA-01
