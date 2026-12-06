@@ -22,7 +22,7 @@ Caso-Gabinete/
     ├── sistema.py           ← GENERADO: clases y gestores del notebook (no editar)
     ├── datos/               ← GENERADO: los 9 CSV del caso (celdas %%writefile)
     ├── pytest.ini           ← configuración de pytest
-    ├── tests/               ← la suite (199 casos)
+    ├── tests/               ← la suite (201 casos)
     │   ├── conftest.py
     │   ├── test_unitarias_entidades.py
     │   ├── test_crud_gestores.py
@@ -60,4 +60,4 @@ python3 -m venv .venv && .venv/bin/pip install pytest
 
 - `sistema.py` y `datos/` **no se editan a mano**: `exportar.py` los sobrescribe en cada ejecución.
 - Las pruebas nunca escriben en `datos/`. Trabajan sobre una copia temporal (ver [pruebas.md](pruebas.md)).
-- Las 5 pruebas de `test_defectos_abiertos.py` **deben fallar** mientras los defectos sigan sin corregirse. Si una empieza a pasar, alguien corrigió el notebook y hay que actualizar la sección 3.6.
+- Las 4 pruebas de `test_defectos_abiertos.py` **deben fallar** mientras los defectos sigan sin corregirse. Si una empieza a pasar, alguien corrigió el notebook y hay que actualizar la sección 3.6.

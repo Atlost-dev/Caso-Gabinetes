@@ -36,13 +36,4 @@ def test_DEF04_no_se_crea_orden_para_pedido_cancelado(s):
     with pytest.raises(ValueError):
         nueva_orden(s)
 
-
-def test_DEF05_pedido_no_sale_incompleto(s):
-    """Punto de integración 4: el pedido de 20 sale con una orden terminada de solo 5 gabinetes."""
-    from conftest import terminar_orden
-    nuevo_pedido(s, cantidad=20)
-    nueva_orden(s, cantidad=5)
-    terminar_orden(s, "OP-001")
-    s.pedidos.asignar_ruta("PED-0101", "RUTA-01")
-    with pytest.raises(ValueError):
-        s.pedidos.cambiar_estado("PED-0101", "en_transito")
+# DEF-05 se corrigió (commit 16328c4); su prueba vive ahora en test_integracion.py como RN-20.

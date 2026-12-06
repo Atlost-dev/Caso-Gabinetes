@@ -24,8 +24,8 @@ Cada prueba que recibe `s` arranca con el inventario original (450 / 12,000 / 80
 | `test_crud_gestores.py` | Componente | 32 | Operaciones de `GestorBase` y gestores: carga de los CSV del caso, duplicados (RN-02), persistencia al recargar, registros inexistentes (`None`/`False`), `actualizar`, referencias (RN-03, RN-04), retiros e ingresos en el límite de 450 kg (RN-05), bloqueo de la edición de la existencia (RN-06) y alerta de stock mínimo (RN-18) |
 | `test_transicion_estados.py` | Componente | 53 | Matriz completa de transiciones: 16 del pedido (RN-09) y 25 de la orden (RN-13). También el recorrido EST-01 a EST-06 (RN-14), avanzar o iniciar desde un estado inválido y la asignación de ruta (RN-16) |
 | `test_carga_lote.py` | Componente | 28 | `limpiar_ciudad` (ciudades válidas e inválidas), `limpiar_fila` (una clase inválida por columna), el `lote_ejemplo.csv` del caso (9 → 2 aceptadas, 7 rechazadas, 7 motivos distintos) y lotes vacíos, sin columnas o inexistentes (RN-17) |
-| `test_integracion.py` | Integración | 36 | Liberación todo o nada entre 74 y 80 gabinetes (RN-07), el pedido de 20, reintegro al cancelar (RN-08), alerta que no bloquea (RN-18), **tabla de decisión** de la salida R1 a R9 (RN-10, RN-11), cancelación del pedido (RN-12), flujo de punta a punta de PED-0101 y capacidad de la línea |
-| `test_defectos_abiertos.py` | Integración | 5 | DEF-01 a DEF-05. **Fallan a propósito** (ver sección 3.6 de [capitulo3.md](capitulo3.md)) |
+| `test_integracion.py` | Integración | 39 | Liberación todo o nada entre 74 y 80 gabinetes (RN-07), el pedido de 20, reintegro al cancelar (RN-08), alerta que no bloquea (RN-18), **tabla de decisión** de la salida R1 a R9 (RN-10, RN-11), cancelación del pedido (RN-12), salida completa del pedido en el límite de 19 y 20 gabinetes (RN-20), flujo de punta a punta de PED-0101 y capacidad de la línea |
+| `test_defectos_abiertos.py` | Integración | 4 | DEF-01 a DEF-04 (DEF-05 se corrigió y pasó a RN-20). **Fallan a propósito** (ver sección 3.6 de [capitulo3.md](capitulo3.md)) |
 
 ## Convención de nombres
 

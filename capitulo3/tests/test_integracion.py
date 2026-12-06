@@ -157,6 +157,21 @@ def test_RN12_cancelacion_del_pedido(s, estado_orden, cancela):
             s.pedidos.cambiar_estado("PED-0101", "cancelado")
 
 
+# --- RN-20 (antes DEF-05): el pedido sale solo si lo terminado cubre su cantidad (límite 19/20) ---
+@pytest.mark.parametrize("producido, sale", [(5, False), (19, False), (20, True)])
+def test_RN20_pedido_no_sale_incompleto(s, producido, sale):
+    nuevo_pedido(s, cantidad=20)
+    nueva_orden(s, cantidad=producido)
+    terminar_orden(s, "OP-001")
+    s.pedidos.asignar_ruta("PED-0101", "RUTA-01")
+    if sale:
+        assert s.pedidos.cambiar_estado("PED-0101", "en_transito") is True
+    else:
+        with pytest.raises(TransicionInvalidaError, match=f"suman {producido} de 20"):
+            s.pedidos.cambiar_estado("PED-0101", "en_transito")
+        assert s.pedidos.buscar("PED-0101").situacion == "pendiente"
+
+
 def test_flujo_punta_a_punta_PED_0101(s):
     nuevo_pedido(s)
     nueva_orden(s)
