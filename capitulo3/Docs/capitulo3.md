@@ -160,7 +160,7 @@ Dos elementos de la Tabla 2.1 no tienen código: la inspección obligatoria (RN-
 
 ## 3.6 Defectos encontrados
 
-La suite encontró cinco defectos. Todos vienen de reglas que el caso de estudio (Capítulo 1) o los puntos de integración de la guía exigen, y que no aparecen en la Tabla 2.12. Ninguno afecta a las reglas RN-01 a RN-18 tal como están escritas. El equipo decidió **documentarlos sin corregir el cuaderno** antes de la entrega. Por eso cada uno conserva su prueba fallando como evidencia y como criterio de aceptación de la corrección futura.
+La suite encontró cinco defectos. Todos vienen de reglas que el caso de estudio (Capítulo 1) o los puntos de integración de la guía exigen, y que no aparecen en la Tabla 2.12. Ninguno afecta a las reglas RN-01 a RN-18 tal como están escritas.
 
 **Tabla 3.8.** Defectos abiertos
 
